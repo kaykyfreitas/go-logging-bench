@@ -1,0 +1,5 @@
+dist/
+.modcache/
+*.exe
+*.test
+*.image

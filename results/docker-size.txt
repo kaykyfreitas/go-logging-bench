@@ -1,0 +1,13 @@
+Go Logging Comparison - Docker Image Size
+Date: 2026-08-19T00:30:21-03:00
+Go version (local): go version go1.26.5 linux/amd64
+Build image: golang:1.26-alpine (must match local major.minor)
+Runtime: scratch (payload = /server copied from the image)
+Size from: docker cp <container>:/server
+
+Library    Size (bytes)  Size (MB)
+-------    ------------  ---------
+stdlog          5779618       5.78
+slog            6066338       6.07
+zap             6189218       6.19
+zerolog         6008994       6.01

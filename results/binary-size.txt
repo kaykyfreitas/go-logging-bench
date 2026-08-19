@@ -1,0 +1,23 @@
+Go Logging Comparison - Binary Size
+Date: 2026-08-19T00:26:36-03:00
+Go version: go version go1.26.5 linux/amd64
+Build flags: CGO_ENABLED=0 go build -ldflags="-s -w"
+
+Library    Size (bytes)    Size (KB) Delta KB
+-------    ------------    --------- --------
+stdlog          5808290         5672 baseline
+slog            6095010         5952     +280
+zap             6217890         6072     +400
+zerolog         6037666         5896     +224
+
+=== Dependency count (go list -deps) ===
+stdlog: 185 packages
+slog: 190 packages
+zap: 198 packages
+zerolog: 192 packages
+
+=== External module cache size ===
+go.uber.org/zap: 1.1M
+github.com/rs/zerolog: 792K
+log/slog: 0 (stdlib)
+log: 0 (stdlib)
